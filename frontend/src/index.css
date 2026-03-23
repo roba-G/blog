@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global body style to ensure the dark theme is consistent */
+body {
+  @apply bg-slate-900 text-slate-200 antialiased;
+}
